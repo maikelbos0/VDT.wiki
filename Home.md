@@ -14,3 +14,4 @@ This plugin is available as a Nuget package.
 * [Events](jQuery-dropdownlist-events)
 * [Text search](jQuery-dropdownlist-text-search)
 * [Defaults and options](jQuery-dropdownlist-defaults-and-options)
+* [Styling](jQuery-dropdownlist-styling)
