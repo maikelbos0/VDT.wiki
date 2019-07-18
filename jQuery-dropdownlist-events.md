@@ -2,8 +2,7 @@ The jQuery-dropdownlist currently provides only a single event that you can subs
 
 ```
 <script type="text/javascript">
-    $('#example-dropdown').dropdownlist();
-    $('#example-dropdown').on('dropdownlist.selectedItemsChanged', function (event) {
+    $('#example-dropdown').dropdownlist().on('dropdownlist.selectedItemsChanged', function (event) {
         $(this).dropdownlist(function (d) {
             console.log(d.fieldName + ": " + d.getSelectedValues());
         });
