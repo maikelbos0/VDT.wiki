@@ -1,0 +1,24 @@
+It's possible to manipulate the selection of items in a dropdownlist via client-side javascript. The dropdownlist plugin can be called with a callback parameter function. The function provides access to the `Dropdownlist` object via `this` as a first parameter. It is possible to call the `dropdownlist` function multiple times on a selector; this will only create the dropdown once but provide access to the dropdownlist on the first and on subsequent calls.
+
+```
+<script type="text/javascript">
+    var selectedValues;
+    
+    $('#example-dropdown').dropdownlist(function(dropdown) {
+        // this refers to the dropdownlist object
+        selectedValues = this.getSelectedValues();
+        
+        // parameter dropdown also refers to the dropdownlist object
+        dropdown.clearSelectedItems();
+    });
+</script>
+```
+
+When also providing options to the dropdownlist, the callback function becomes the second parameter of the call to the `dropdownlist` function.
+
+<script type="text/javascript">
+    var options = {
+        isMultiselect: function() { return true; }
+    };
+    $('#example-dropdown').dropdownlist();
+</script>
