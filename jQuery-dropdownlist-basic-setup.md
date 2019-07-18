@@ -6,7 +6,7 @@ Include the following script files and optionally the style sheet in your page(s
 <script type="text/javascript" src="Scripts/jquery-dropdownlist.min.js"></script>
 ```
 
-The plugin can be used to transform any element with children into a dropdown simply by calling the `dropdownlist` function on the jQuery object.
+The plugin can be used to transform any element with children into a dropdown simply by calling the `dropdownlist` function on the jQuery object. It supports creating multiple dropdowns at the same for a jQuery object containing more than one element.
 
 ```
 <div id="example-dropdown">
