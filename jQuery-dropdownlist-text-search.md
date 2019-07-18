@@ -4,6 +4,8 @@ For single-select dropdownlists, the textbox appears when opening the dropdownli
 
 For multiselect dropdownlists, the textbox appears as the first item in the opened dropdownlist as a filter.
 
+When entering text into the search, the dropdownlist will show all items containing the search text. This search is case insensitive.
+
 ```
 <div id="example-dropdown" data-text-search="true">
     <div>Choice number 1</div>
