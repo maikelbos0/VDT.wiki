@@ -6,4 +6,8 @@ This plugin is available as a Nuget package.
 
 * [Basic setup](jQuery-dropdownlist-basic-setup)
 * [Working with values](jQuery-dropdownlist-working-with-values)
+* [Input field name](jQuery-dropdownlist-input-field-name)
+* [Initialize selected items](jQuery-dropdownlist-initialize-selected-items)
 * [Multiselect](jQuery-dropdownlist-multiselect)
+* [Select all](jQuery-dropdownlist-select-all)
+* [Text search](jQuery-dropdownlist-text-search)
