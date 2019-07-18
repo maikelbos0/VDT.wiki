@@ -16,9 +16,20 @@ It's possible to manipulate the selection of items in a dropdownlist via client-
 
 When also providing options to the dropdownlist, the callback function becomes the second parameter of the call to the `dropdownlist` function.
 
+```
 <script type="text/javascript">
     var options = {
         isMultiselect: function() { return true; }
     };
     $('#example-dropdown').dropdownlist();
 </script>
+```
+
+## Functions
+
+* `getSelectedItems()` returns a jQuery object containing currently selected items
+* `getSelectedValues()` returns an array of currently selected values
+* `setSelectedItems(selector)` sets the selected items to only the items matching the provided selection or selector
+* `selectAllItems()` selects all items
+* `clearSelectedItems()` deselects all items
+* `remove()` removes the dropdownlist functionality and restores the elements to their original condition
