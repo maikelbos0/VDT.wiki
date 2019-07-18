@@ -10,4 +10,7 @@ This plugin is available as a Nuget package.
 * [Initialize selected items](jQuery-dropdownlist-initialize-selected-items)
 * [Multiselect](jQuery-dropdownlist-multiselect)
 * [Select all](jQuery-dropdownlist-select-all)
+* [Manipulating the selection](jQuery-dropdownlist-manipulating-the-selection)
+* [Events](jQuery-dropdownlist-events)
 * [Text search](jQuery-dropdownlist-text-search)
+* [Defaults and options](jQuery-dropdownlist-defaults-and-options)
