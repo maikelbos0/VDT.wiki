@@ -6,4 +6,4 @@ A jQuery plugin that makes it easy to transform any html-element with children i
 
 This plugin is available as a Nuget package.
 
-* [Basic-setup](jQuery-dropdownlist---Basic-setup)
+* [Basic setup](jQuery-dropdownlist---Basic-setup)
