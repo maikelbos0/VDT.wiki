@@ -21,7 +21,9 @@ When also providing options to the dropdownlist, the callback function becomes t
     var options = {
         isMultiselect: function() { return true; }
     };
-    $('#example-dropdown').dropdownlist();
+    $('#example-dropdown').dropdownlist(options, function () {
+        console.log(this.getSelectedValues());
+    });
 </script>
 ```
 
