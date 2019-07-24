@@ -30,7 +30,7 @@ public ActionResult Index() {
 In your view, use the HTML helper extensions to render the dropdownlist.
 
 ```
-@using vdt.jquerydropdownlist.MVC;
+@using vdt.jquerydropdownlist.MVC
 
 @Html.JQueryDropdownlistFor(model => model.DemoProperty)
 ```
