@@ -1,4 +1,4 @@
-When you receive your viewmodel in a postback, the MVC framework will automatically bind the user selected values to the `SelectedValues` property of your dropdownlist. Please note that all other properties will be reset to their default values.
+When you receive your viewmodel in a postback, the MVC framework will automatically bind the user selected values to the `SelectedValues` property of your dropdownlist. This property acts completely independent from the `Items` property and it is not necessary to have the items available when working with the selected values. Please note that all other properties will be reset to their default values.
 
 ```
 public ActionResult Index() {
