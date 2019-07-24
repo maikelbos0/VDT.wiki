@@ -15,3 +15,11 @@ This plugin is available as a Nuget package.
 * [Text search](jQuery-dropdownlist-text-search)
 * [Defaults and options](jQuery-dropdownlist-defaults-and-options)
 * [Styling](jQuery-dropdownlist-styling)
+
+## jQuery-dropdownlist.MVC
+
+An extension to the jQuery-dropdownlist plugin that makes it simple to use as part of your viewmodels.
+
+This plugin is available as a Nuget package.
+
+* [Basic setup](jQuery-dropdownlist-MVC-basic-setup)
