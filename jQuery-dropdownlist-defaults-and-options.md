@@ -38,4 +38,12 @@ Below are all options that you can provide your own implementation of.
 * `getEmptyText()` should return the text that is displayed in a multiselect dropdownlist when no items are selected
 * `isMultiselect(element)` should return true for elements which should be multiselect
 * `hasTextSearch(element)` should return true for elements which should have a text search
+* `isTextSearchInsideSelector` should return true for elements which should have the text search inside the selector instead of inside the list
 * `itemMatchesTextSearch(item, searchText)` should return true for items that should be displayed when filtering on the search text
+* `getContainerAttributes` should return an object with html attributes to apply to the containers (top-level element) of dropdownlists
+* `getSelectorAttributes` should return an object with html attributes to apply to the selectors of dropdownlists
+* `getSelectorTextAttributes` should return an object with html attributes to apply to the text element inside the selectors of dropdownlists
+* `getSelectorToggleAttributes` should return an object with html attributes to apply to the toggle arrow element inside the selectors of dropdownlists
+* `getListAttributes` should return an object with html attributes to apply to the list container of the elements
+* `getTextSearchAttributes` should return an object with html attributes to apply to the text search of dropdownlists
+* `getInputAttributes` should return an object with html attributes to apply to the input for items inside the elements
