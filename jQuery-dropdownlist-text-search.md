@@ -1,8 +1,6 @@
 You can add a search field to the jQuery-dropdownlist. If the `data-text-search` attribute is present and is not set to false, a textbox will be added to the dropdownlist.
 
-For single-select dropdownlists, the textbox appears when opening the dropdownlist as a form of autocomplete.
-
-For multiselect dropdownlists, the textbox appears as the first item in the opened dropdownlist as a filter.
+By default, the textbox appears as the first item in the opened dropdownlist as a filter. when you set the `selector-text-search` attribute to true, the textbox appears when opening the dropdownlist as a form of autocomplete.
 
 When entering text into the search, the dropdownlist will show all items containing the search text. This search is case insensitive.
 
