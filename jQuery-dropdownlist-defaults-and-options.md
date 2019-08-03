@@ -33,6 +33,7 @@ Below are all options that you can provide your own implementation of.
 * `getSelectAllItem(element)` should return the item inside the element that should function as the select all option
 * `isItemSelected(item)` should return true for elements that should be selected when creating the dropdownlist
 * `getFieldName(element)` should return the field name of the input fields that are created for items
+* `isDisabled(element)` should return true if the dropdownlist needs to be disabled on initialization
 * `getItemValue(item)` should return the value of an item
 * `getItemText(item)` should return the text value of an item to be displayed in the closed dropdownlist
 * `getEmptyText()` should return the text that is displayed in a multiselect dropdownlist when no items are selected
