@@ -27,21 +27,24 @@ When also providing options to the dropdownlist, the callback function becomes t
 </script>
 ```
 
+Please note that this gives you access to the dropdownlist internal properties. Manipulating these properties is unsupported and can create unexpected side effects.
+
 ## Functions
 
 * General
-** `remove()` removes the dropdownlist functionality and restores the elements to their original condition
+    * `remove()` removes the dropdownlist functionality and restores the elements to their original condition
 * Visibility
-** `isVisible()` returns true if the dropdownlist is expanded or false if it is not
-** `toggle()` expands the dropdownlist if it is hidden or hides the dropdownlist if it is visible
-** `hide()` hides the dropdownlist if it is visible; it triggers the `dropdownlist.hidden` event if it was
-** `show()` shows the dropdownlist if it is hidden; it triggers the `dropdownlist.shown` event if it was
+    * `isVisible()` returns true if the dropdownlist is expanded or false if it is not
+    * `toggle()` expands the dropdownlist if it is hidden or hides the dropdownlist if it is visible
+    * `hide()` hides the dropdownlist if it is visible; it triggers the `dropdownlist.hidden` event if it was
+    * `show()` shows the dropdownlist if it is hidden; it triggers the `dropdownlist.shown` event if it was
 * Selection
-** `getSelectedItems()` returns a jQuery object containing currently selected items
-** `getSelectedValues()` returns an array of currently selected values
-** `setSelectedItems(selector)` sets the selected items to only the items matching the provided selection or selector
-** `selectAllItems()` selects all items
-** `clearSelectedItems()` deselects all items
+    * `getSelectedItems()` returns a jQuery object containing currently selected items
+    * `getSelectedValues()` returns an array of currently selected values
+    * `setSelectedItems(selector)` sets the selected items to only the items matching the provided selection or selector
+    * `selectAllItems()` selects all items
+    * `clearSelectedItems()` deselects all items
 * Internal functions
-** `createElement(tagName, className, attr1, ..., attrN)` creates elements with the appropriate attributes
-** `scrollToActiveItem()` scrolls to the currently active item if there is one and the browser supports this
+    * `createElement(tagName, className, attr1, ..., attrN)` creates elements with the appropriate attributes
+    * `scrollToActiveItem()` scrolls to the currently active item if there is one and the browser supports this
+    * `setSelectorText()` sets the text of the selector to the text of the current selected values
