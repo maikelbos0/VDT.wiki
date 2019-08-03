@@ -1,4 +1,4 @@
-When creating a dropdownlist, sometimes you want it to be disabled until some other input occurs. To achieve this, set the data-disabled attribute to 'true'. To enable the dropdownlist afterwards, see [Manipulating the dropdownlist after creating](jQuery-dropdownlist-manipulating-the-dropdownlist-after-creating).
+When creating a dropdownlist, sometimes you want it to be disabled until some other input occurs. To achieve this, set the data-disabled attribute to 'true'. To enable the dropdownlist afterwards, see [manipulating the dropdownlist after creating](jQuery-dropdownlist-manipulating-the-dropdownlist-after-creating).
 
 ```
 <div id="example-dropdown" data-disabled="true">
