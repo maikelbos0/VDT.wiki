@@ -33,6 +33,8 @@ Please note that this gives you access to the dropdownlist internal properties. 
 
 * General
     * `remove()` removes the dropdownlist functionality and restores the elements to their original condition
+    * `enable()` enables the dropdownlist and its form fields if it is currently disabled
+    * `disable()` disables the dropdownlist and its form fields if it is currently enabled
 * Visibility
     * `isVisible()` returns true if the dropdownlist is expanded or false if it is not
     * `toggle()` expands the dropdownlist if it is hidden or hides the dropdownlist if it is visible
@@ -44,6 +46,7 @@ Please note that this gives you access to the dropdownlist internal properties. 
     * `setSelectedItems(selector)` sets the selected items to only the items matching the provided selection or selector
     * `selectAllItems()` selects all items
     * `clearSelectedItems()` deselects all items
+    * `areAllItemsSelected()` returns true if all items are selected, otherwise false
 * Internal functions
     * `createElement(tagName, className, attr1, ..., attrN)` creates elements with the appropriate attributes
     * `scrollToActiveItem()` scrolls to the currently active item if there is one and the browser supports this
