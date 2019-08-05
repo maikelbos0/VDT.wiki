@@ -1,4 +1,4 @@
-Include the jQuery-dropdownlist.MVC package in your project and make sure to include references to the jQuery-dropdownlist files in your pages (see (jQuery-dropdownlist basic setup)[jQuery-dropdownlist-basic-setup]). Then add a property of type `vdt.jquerydropdownlist.MVC.JQueryDropdownlist` to your viewmodel.
+Include the jQuery-dropdownlist.MVC package in your project and make sure to include references to the jQuery-dropdownlist files in your pages (see [jQuery-dropdownlist-basic-setup](jQuery-dropdownlist basic setup)). Then add a property of type `vdt.jquerydropdownlist.MVC.JQueryDropdownlist` to your viewmodel.
 
 ```
 using vdt.jquerydropdownlist.MVC;
