@@ -39,10 +39,10 @@ A jQuery plugin that makes it easy to create a grid view for your tabular data. 
 * [Selecting](jQuery-datagridview-selecting)
 * [Sorting](jQuery-datagridview-sorting)
 * [Paging](jQuery-datagridview-paging)
-* [Resizing headers](jQuery-datagridview-resizing-headers)
-* [Moving headers](jQuery-datagridview-moving-headers)
-* [Manipulating the datagridview after creating](jQuery-datagridview-manipulating-the-datagridview-after-creating)
-* [Events](jQuery-datagridview-events)
-* [Defaults and options](jQuery-datagridview-defaults-and-options)
+* [Resizing headers](jQuery-datagridview-resizing-headers) - TODO
+* [Moving headers](jQuery-datagridview-moving-headers) - TODO
+* [Manipulating the datagridview after creating](jQuery-datagridview-manipulating-the-datagridview-after-creating) - TODO
+* [Events](jQuery-datagridview-events) - TODO
+* [Defaults and options](jQuery-datagridview-defaults-and-options) - TODO
 * [Footer plugins](jQuery-datagridview-footer-plugins)
-* [Styling](jQuery-datagridview-styling)
+* [Styling](jQuery-datagridview-styling) - TODO
