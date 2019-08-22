@@ -26,13 +26,16 @@ Paging elements are created on the bottom of your grid based on the meta data su
 When both sorting and paging are available, it is recommended to use the same event handler for both events. They have the same signature and normally both would refresh your data and meta data.
 
 By default, a number of paging plugins is available for your data grid:
-* `displayBasic` is a basic text that shows the current page and total pages; it provides
-* `displayFull` is a basic display that shows the current page and total pages
+* `displayBasic` is a basic text that shows the current page and total pages; it provides no paging functionality
+* `displayFull` is a text that shows the current page and total pages with current items and total items; it provides no paging functionality
+* `prevNext` is a pager that has buttons for first, previous, next and last page, as well as numbered buttons for the 5 previous and next pages if applicable; any of these buttons can be hidden by css if desired
+* `pageInput`
+* `pageSizeInput`
 
 Of these plugins, the following are enabled by default in this order:
-                $.fn.datagridview.footerPlugins.prevNext,
-                $.fn.datagridview.footerPlugins.pageInput,
-                $.fn.datagridview.footerPlugins.pageSizeInput,
-                $.fn.datagridview.footerPlugins.displayFull
+* `prevNext`
+* `pageInput`
+* `pageSizeInput`
+* `displayFull`
 
-Should you want to set these up differently or remove them altogether, please see [defaults and options](jQuery-datagridview-defaults-and-options). Should you want to create your own
+Should you want to set these up differently or remove them altogether, please see [defaults and options](jQuery-datagridview-defaults-and-options). Should you want to create your own, you can create your own function as below and pass it to the `getFooterPlugins` option.
