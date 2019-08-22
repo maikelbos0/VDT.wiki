@@ -17,7 +17,7 @@ As mentioned in [column options](jQuery-datagridview-column-options), by default
         let data = [];
 
         $(this).datagridview(function () {
-            this.populate(d.metaData, d.data);
+            this.populate(metaData, data);
         });
     });
 </script>
