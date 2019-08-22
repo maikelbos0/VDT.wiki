@@ -12,7 +12,7 @@ The plugin creates an in-place grid view on any element of your choosing by call
 <div id="example-table"></div>
 
 <script type="text/javascript">
-    $('#example-table').dropdownlist({
+    $('#example-table').datagridview({
         columns: [
             { data: 'firstName' },
             { data: 'lastName' }
