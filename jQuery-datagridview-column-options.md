@@ -11,7 +11,7 @@ In a data grid view, there is only one required option: the columns to the grid.
                 data: 'amountString',
                 sortable: true,
                 sortData: 'amount',
-                className: 'text-right',
+                class: 'text-right',
                 width: 25,
                 visible: true,
                 renderer: function (cell, value, dataObj) {
@@ -28,7 +28,7 @@ The entire list of options available per column is:
 * `data` is the name of the property of the data object that will be used to populate the cell
 * `sortable` is a boolean to indicate whether or not the user can click the column header to initiate a sorting event; defaults to true
 * `sortData` is the name of the property of the data object that will be used in the `DataGridViewMetaData` property `sortColumn` to indicate the column that your data source should sort on; if omitted will default to the value of `data`
-* `className` is an optional class that will be set on the header and all other cells; this allows you to align or decorate text
+* `class` is an optional css class that will be set on the header and all other cells; this allows you to align or decorate text
 * `width` is the width out of 100% to set the width of the column to; defaults to 10%
     * If the total width of all columns exceeds 100% a horizontal scrollbar will appear;
     * If the total width of all columns is less than 100% it will appear adjusted to 100%
