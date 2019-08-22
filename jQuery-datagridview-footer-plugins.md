@@ -19,7 +19,7 @@ function myPager (footerElement, metaData, datagridview) {
 }
 ```
 The footer plugin functions are called with the following parameters:
-* `footerElement` is the div in which your content should be placed
+* `footerElement` is a jQuery object representing the div in which your content should be placed
 * `metaData` is the current and latest version of the meta data, including page, page size, total items and total pages
 * `datagridview` is a reference to the data grid object itself.
 
