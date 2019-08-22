@@ -27,10 +27,16 @@ This plugin is available as a Nuget package.
 * [Posting back the form](jQuery-dropdownlist-MVC-posting-back-the-form)
 * [HTML attributes](jQuery-dropdownlist-MVC-HTML-attributes)
 
-# This next section is a work in progress
+# This next section is work in progress
 
 ## jQuery-datagridview
 
 * [Basic setup](jQuery-datagridview-basic-setup)
+* [Populating](jQuery-datagridview-[populating)
 * [Column options](jQuery-datagridview-column-options)
 * [Selecting](jQuery-datagridview-selecting)
+* Sorting
+* Paging
+* Resizing headers
+* Moving headers
+* [Manipulating the datagridview after creating](jQuery-datagridview-manipulating-the-datagridview-after-creating)
