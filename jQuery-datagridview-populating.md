@@ -7,7 +7,7 @@ Once the grid is in place, you can populate it using the `populate` function ins
 <div id="example-table"></div>
 
 <script type="text/javascript">
-    $('#example-table').dropdownlist({
+    $('#example-table').datagridview({
         columns: [
             { data: 'firstName' },
             { data: 'lastName' }
