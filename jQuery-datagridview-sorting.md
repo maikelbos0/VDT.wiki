@@ -1,4 +1,4 @@
-As mentioned in [column options](jQuery-datagridview-column-options), by default sorting is enabled for all columns, except for those columns where the property `sortable` is explicitly set to false. When sorting is enabled for a column, the current internal meta data object for the data grid is updated, and a `datagridview.sorted` event is triggered on the element that was turned into a data grid view.
+As mentioned in [column options](jQuery-datagridview-column-options), by default sorting is enabled for all columns, except for those columns where the property `sortable` is explicitly set to false. When sorting is enabled for a column, the current internal meta data object for the data grid is updated, and a `datagridview.sorted` event is triggered on the element that was turned into a data grid view. This event provides a copy of the meta data as a second parameter of the handler.
 
 ```
 <div id="example-table"></div>
