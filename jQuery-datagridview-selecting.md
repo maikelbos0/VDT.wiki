@@ -4,7 +4,7 @@ To enable selecting rows in the data grid, you can use the `data-select` attribu
 <div id="example-table" data-select="true" data-multiselect="true"></div>
 
 <script type="text/javascript">
-    $('#example-table').dropdownlist({
+    $('#example-table').datagridview({
         columns: [
             { data: 'firstName' },
             { data: 'lastName' }
