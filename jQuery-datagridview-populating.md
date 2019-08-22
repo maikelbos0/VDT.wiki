@@ -14,7 +14,7 @@ Once the grid is in place, you can populate it using the `populate` function ins
         ]
     }, function () {
         this.populate(new DataGridViewMetaData(
-            'firstName', // current
+            'firstName', // Current sort column
             false, // Sort descending
             25, // Page size
             0, // Current page
@@ -26,6 +26,8 @@ Once the grid is in place, you can populate it using the `populate` function ins
     );
 </script>
 ```
+
+The `sortColumn` parameter should match the `sortData` property of a column if it is present; otherwise it should match the required `data` property.
 
 Please note that the meta data you pass will not be used to manipulate, sort, or slice the data in any way. For example, it is therefore possible to provide a page size smaller than the number of items in the `data` array and the grid view will still show all your items.
 
