@@ -35,11 +35,11 @@ This plugin is available as a Nuget package.
 * [Populating](jQuery-datagridview-[populating)
 * [Column options](jQuery-datagridview-column-options)
 * [Selecting](jQuery-datagridview-selecting)
-* Sorting
-* Resizing headers
-* Moving headers
+* [Sorting](jQuery-datagridview-sorting)
+* [Resizing headers](jQuery-datagridview-resizing-headers])
+* [Moving headers](jQuery-datagridview-moving-headers])
 * [Manipulating the datagridview after creating](jQuery-datagridview-manipulating-the-datagridview-after-creating)
 * [Events](jQuery-datagridview-events)
 * [Defaults and options](jQuery-datagridview-defaults-and-options)
-* Paging plugins
+* [Paging plugins](jQuery-datagridview-paging-plugins)
 * [Styling](jQuery-datagridview-styling)
