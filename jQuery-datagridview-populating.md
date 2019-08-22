@@ -31,4 +31,4 @@ The `sortColumn` parameter should match the `sortData` property of a column if i
 
 Please note that the meta data you pass will not be used to manipulate, sort, or slice the data in any way. For example, it is therefore possible to provide a page size smaller than the number of items in the `data` array and the grid view will still show all your items.
 
-The populate function will automatically correct the paging elements and the sort display to the provided details; it is therefore perfectly possible to change all sorting and paging options (like sort column page size and current page) when calling `populate`, allowing you to use external elements to determine both the data and the meta data.
+The populate function will automatically correct the paging elements and the sort display to the provided details; it is therefore perfectly possible to change all sorting and paging options (like sort column, page size and current page) when calling `populate`, allowing you to use external elements to determine both the data and the meta data.
