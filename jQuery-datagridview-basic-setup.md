@@ -21,14 +21,14 @@ The plugin creates an in-place grid view on any element of your choosing by call
 </script>
 ```
 
-Please note that creating the grid view is a separate step from populating it. After creating it you need to call the `populate` function in a callback. This callback can also be passed as the second parameter when creating a dropdownlist; see [Manipulating the datagridview after creating](jQuery-datagridview-manipulating-the-datagridview-after-creating) for more information.
+Please note that creating the grid view is a separate step from populating it. After creating it you need to call the `populate` function in a callback. For a full explanation on populating, see [populating](jQuery-datagridview-[populating). This callback can also be passed as the second parameter when creating a dropdownlist; see [manipulating the datagridview after creating](jQuery-datagridview-manipulating-the-datagridview-after-creating) for more information.
 
 ```
 <script type="text/javascript">
     $('#example-table-1').dropdownlist(function () {
-        this.populate([
-            { data: 'firstName' },
-            { data: 'lastName' }
+        this.populate(new DataGridViewMetaData(null, false, 25, 0, 2), [
+            { firstName: 'Keanu', lastName: 'Reeves' },
+            { firstName: 'Laurence', lastName: 'Fishburne' }
         ]);
     });
 </script>
