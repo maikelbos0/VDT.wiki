@@ -21,7 +21,7 @@ Columns will be rendered in order of the array; to initially use a different col
 <div id="example-table"></div>
 
 <script type="text/javascript">
-    $('#example-table').dropdownlist({
+    $('#example-table').datagridview({
         columns: [
             { data: 'invoiceNumber' },
             {
