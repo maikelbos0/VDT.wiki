@@ -29,3 +29,4 @@ When the selection changes, a `datagridview.selectionChanged` event is triggered
     });
 </script>
 ```
+When both moving and resizing columns are available, it is recommended to use the same event handler for both events. They have the same signature and normally both would require you to perform the same action with the new column definitions.
