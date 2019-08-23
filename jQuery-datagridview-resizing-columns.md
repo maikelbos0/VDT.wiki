@@ -1,0 +1,1 @@
+The data grid has an option to allow users to resize the columns in the grid by dragging the edge of the header. To enable this behaviour, you can use the `data-column-resize` attribute on the element that will be transformed into a data grid. 
