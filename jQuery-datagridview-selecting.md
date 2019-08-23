@@ -19,3 +19,13 @@ If multiselect is enabled, the following operations are enabled automatically:
 * Clicking a first item and then SHIFT+clicking a second to select a range
 * Mouse drag to select a range
 * SHIFT and mouse drag can be combined with CTRL to select multiple ranges
+
+When the selection changes, a `datagridview.selectionChanged` event is triggered. This event provides an array with the selected data in the second parameter.
+
+```
+<script type="text/javascript">
+    $('#example-table').on('datagridview.selectionChanged', function (event, data) {
+        // Perform actions based on the data here
+    });
+</script>
+```
