@@ -27,8 +27,6 @@ This plugin is available as a Nuget package.
 * [Posting back the form](jQuery-dropdownlist-MVC-posting-back-the-form)
 * [HTML attributes](jQuery-dropdownlist-MVC-HTML-attributes)
 
-# This next section is work in progress
-
 ## jQuery-datagridview
 
 A jQuery plugin that makes it easy to create a grid view for your tabular data. It allows you to create a table layout on the fly for an array of data-objects while leaving you in full control of where the data comes from.
