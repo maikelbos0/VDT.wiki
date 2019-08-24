@@ -34,12 +34,12 @@ Please note that this gives you access to the datagridview internal properties. 
 ## Functions
 
 * General
-    * `populate(metaData, data)`
-    * `remove()`
-    * `getMetaData()`
-    * `getColumns()`
-    * `initiatePaging(page, rowsPerPage)`
-    * `toggleColumnVisibility(id, visible)`
+    * `populate(metaData, data)` populates the grid with the given `DataGridViewMetaData` object and `data` array
+    * `remove()` removes the datagridview functionality and restores the element to its original condition
+    * `getMetaData()` returns the currently used `DataGridViewMetaData` object to allow you to repopulate the grid
+    * `getColumns()` returns the currently used column definitions
+    * `initiatePaging(page, rowsPerPage)` triggers a paging event with the current meta data and new page/rows per page
+    * `toggleColumnVisibility(id, visible)` shows or hides the column referenced by the id; to find the id get the column id from `getColumns`
 * Selection
     * `getSelectedRows()`
     * `getSelectedIndexes()`
