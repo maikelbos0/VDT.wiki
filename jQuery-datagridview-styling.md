@@ -6,11 +6,11 @@ The datagridview only provides very basic styling in the provided style sheet `j
 * `.datagridview-header-cell` are the individual column headers within the header
 * `.datagridview-header-cell-sortable` are only the sortable column headers
 * `.datagridview-header-drag` are the elements to hold to drag to change column size
-* `.datagridview-header-move-title`
-* `.datagridview-header-move-indicator`
-* `.datagridview-sort-toggle`
-* `.datagridview-sort-toggle-ascending`
-* `.datagridview-sort-toggle-descending`
+* `.datagridview-header-move-title` element contains the header title of the header that's being dragged to move a column and is attached to the mouse position
+* `.datagridview-header-move-indicator` is the arrow pointing at the new column position while dragging a header to move a column
+* `.datagridview-sort-toggle` is the element displaying the current sort order if applicable
+* `.datagridview-sort-toggle-ascending` gets added to the sort toggle when sorting ascending
+* `.datagridview-sort-toggle-descending` gets added to the sort toggle when sorting descending
 * `.datagridview-body`
 * `.datagridview-row`
 * `.datagridview-row-selecting`
