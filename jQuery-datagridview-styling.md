@@ -1,4 +1,4 @@
-The datagridview only provides very basic styling in the provided style sheet; the various elements can be accessed with the following css classes:
+The datagridview only provides very basic styling in the provided style sheet `jquery-datagridview.style.css`; you can use this as a template to create your own style. The various css classes the data grid uses are:
 
 * `.datagridview` is the original element and the main container of the datagridview
 * `.datagridview-content-container` is the scroll container for the header and body
