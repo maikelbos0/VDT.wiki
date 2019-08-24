@@ -48,8 +48,8 @@ Please note that this gives you access to the datagridview internal properties. 
     * `setSelectedIndexes(indexes)`
     * `setSelectedData(filter)`
 * Internal
-    * `setColumnStyle()`
+    * `setColumnStyle()` sets the width and visibility of the columns
     * `createElement(tagName, className, attr1, ..., attrN)` creates elements with the appropriate attributes
-    * `displaySortOrder()`
-    * `displayFooters()`
+    * `displaySortOrder()` sets the sorting icon as needed
+    * `displayFooters()` creates the footers based on the meta data
     * `alterSelection(selectedRows, toggle, resetSelection)` alters the selection and triggers `selectionChanged` event if needed
