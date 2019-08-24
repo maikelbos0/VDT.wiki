@@ -35,16 +35,16 @@ Below are all options that you can provide your own implementation of.
 * `allowColumnMove` should return true for grids that allow their columns to be switched around
 * `allowSelect` should return true for grids that allow a user to select rows
 * `isMultiselect` should return true for multiple selection; this only works if `allowSelect` returns true for a grid
-* `getContentContainerAttributes`
-* `getHeaderAttributes`
-* `getSortToggleAttributes`
-* `getHeaderCellAttributes`
-* `getHeaderDragAttributes`
-* `getHeaderMoveIndicatorAttributes`
-* `getHeaderMoveTitleAttributes`
-* `getBodyAttributes`
-* `getRowAttributes`
-* `getCellAttributes`
-* `getFooterAttributes`
-* `getFooterElementAttributes`
-* `getStyleAttributes`
+* `getContentContainerAttributes` should return an object with html attributes to apply to the content containers of grids
+* `getHeaderAttributes` should return an object with html attributes to apply to the header row of grids
+* `getSortToggleAttributes` should return an object with html attributes to apply to the sort toggle in the sorted column in grids
+* `getHeaderCellAttributes` should return an object with html attributes to apply to the header cells of grids
+* `getHeaderDragAttributes` should return an object with html attributes to apply to the header drag handles in the header cells of grids
+* `getHeaderMoveIndicatorAttributes` should return an object with html attributes to apply to the arrow indicator that shows when moving a header
+* `getHeaderMoveTitleAttributes` should return an object with html attributes to apply to the title element that shows when moving a header
+* `getBodyAttributes` should return an object with html attributes to apply to the container of data rows of grids
+* `getRowAttributes` should return an object with html attributes to apply to the data rows of grids
+* `getCellAttributes` should return an object with html attributes to apply to the data cells of grids
+* `getFooterAttributes` should return an object with html attributes to apply to the footer container of grids
+* `getFooterElementAttributes` should return an object with html attributes to apply to the individual footer elements of grids
+* `getStyleAttributes` should return an object with html attributes to apply to the style elements that grids use for column width and visibility
