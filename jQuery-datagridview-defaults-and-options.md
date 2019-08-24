@@ -35,7 +35,16 @@ Below are all options that you can provide your own implementation of.
 * `allowColumnMove` should return true for grids that allow their columns to be switched around
 * `allowSelect` should return true for grids that allow a user to select rows
 * `isMultiselect` should return true for multiple selection; this only works if `allowSelect` returns true for a grid
-* ``
-* ``
-* ``
-* ``
+* `getContentContainerAttributes`
+* `getHeaderAttributes`
+* `getSortToggleAttributes`
+* `getHeaderCellAttributes`
+* `getHeaderDragAttributes`
+* `getHeaderMoveIndicatorAttributes`
+* `getHeaderMoveTitleAttributes`
+* `getBodyAttributes`
+* `getRowAttributes`
+* `getCellAttributes`
+* `getFooterAttributes`
+* `getFooterElementAttributes`
+* `getStyleAttributes`
