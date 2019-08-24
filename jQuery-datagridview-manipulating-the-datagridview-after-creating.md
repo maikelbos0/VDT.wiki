@@ -34,12 +34,12 @@ Please note that this gives you access to the datagridview internal properties. 
 ## Functions
 
 * General
-    * `populate`
-    * `remove`
-getMetaData
-getColumns
-initiatePaging
-toggleColumnVisibility
+    * `populate(metaData, data)`
+    * `remove()`
+    * `getMetaData()`
+    * `getColumns()`
+    * `initiatePaging(page, rowsPerPage)`
+    * `toggleColumnVisibility(id, visible)`
 * Selection
 getSelectedRows
 getSelectedIndexes
