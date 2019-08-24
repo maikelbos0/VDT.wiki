@@ -13,3 +13,18 @@ It's possible to manipulate the datagridview via client-side javascript. The dat
     });
 </script>
 ```
+
+When creating the grid, the callback function becomes the second parameter of the call to the datagridview function.
+
+```
+<script type="text/javascript">
+    $('#example-table').datagridview({
+        [
+            { data: 'firstName' },
+            { data: 'lastName' }
+        ]
+    }, function () {
+        console.log(this.getColumns());
+    });
+</script>
+```
