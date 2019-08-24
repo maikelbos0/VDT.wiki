@@ -28,3 +28,7 @@ When creating the grid, the callback function becomes the second parameter of th
     });
 </script>
 ```
+
+Please note that this gives you access to the datagridview internal properties. Manipulating these properties is unsupported and can create unexpected side effects.
+
+## Functions
