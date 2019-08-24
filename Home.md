@@ -45,4 +45,4 @@ A jQuery plugin that makes it easy to create a grid view for your tabular data. 
 * [Events](jQuery-datagridview-events)
 * [Defaults and options](jQuery-datagridview-defaults-and-options) - TODO
 * [Footer plugins](jQuery-datagridview-footer-plugins)
-* [Styling](jQuery-datagridview-styling) - TODO
+* [Styling](jQuery-datagridview-styling)
