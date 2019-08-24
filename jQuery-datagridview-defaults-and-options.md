@@ -31,10 +31,10 @@ Below are all options that you can provide your own implementation of.
 
 * `getMetaData` should return the initial meta data to use for the grid; it should return a `DataGridViewMetaData` object
 * `getFooterPlugins` should return the plugin functions to use for building the footer; see [footer plugins](jQuery-datagridview-footer-plugins) for more information
-* ``
-* ``
-* ``
-* ``
+* `allowColumnResize` should return true for resizable columns in your grid
+* `allowColumnMove` should return true for grids that allow their columns to be switched around
+* `allowSelect` should return true for grids that allow a user to select rows
+* `isMultiselect` should return true for multiple selection; this only works if `allowSelect` returns true for a grid
 * ``
 * ``
 * ``
