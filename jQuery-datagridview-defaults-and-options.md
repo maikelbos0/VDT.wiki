@@ -24,3 +24,18 @@ All defaults and options are defined as functions to make them as flexible as po
     });
 </script>
 ```
+
+##Options
+
+Below are all options that you can provide your own implementation of.
+
+* `getMetaData` should return the initial meta data to use for the grid; it should return a `DataGridViewMetaData` object
+* `getFooterPlugins` should return the plugin functions to use for building the footer; see [footer plugins](jQuery-datagridview-footer-plugins) for more information
+* ``
+* ``
+* ``
+* ``
+* ``
+* ``
+* ``
+* ``
