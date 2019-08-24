@@ -32,3 +32,24 @@ When creating the grid, the callback function becomes the second parameter of th
 Please note that this gives you access to the datagridview internal properties. Manipulating these properties is unsupported and can create unexpected side effects.
 
 ## Functions
+
+* General
+    * `populate`
+    * `remove`
+getMetaData
+getColumns
+initiatePaging
+toggleColumnVisibility
+* Selection
+getSelectedRows
+getSelectedIndexes
+getSelectedData
+setSelectedRows
+setSelectedIndexes
+setSelectedData
+* Internal
+    * `setColumnStyle`
+    * `createElement`
+displaySortOrder
+displayFooters
+alterSelection
