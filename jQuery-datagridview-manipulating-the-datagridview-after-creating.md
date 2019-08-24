@@ -41,12 +41,13 @@ Please note that this gives you access to the datagridview internal properties. 
     * `initiatePaging(page, rowsPerPage)` triggers a paging event with the current meta data and new page/rows per page
     * `toggleColumnVisibility(id, visible)` shows or hides the column referenced by the id; to find the id get the column id from `getColumns`
 * Selection
-    * `getSelectedRows()`
-    * `getSelectedIndexes()`
-    * `getSelectedData()`
-    * `setSelectedRows(selector)`
-    * `setSelectedIndexes(indexes)`
-    * `setSelectedData(filter)`
+    * `getSelectedRows()` returns a jQuery object containing currently selected rows
+    * `getSelectedIndexes()` returns an array containing the currently selected row indexes
+    * `getSelectedData()` returns an array containing the currently selected data objects
+    * `setSelectedRows(selector)` sets the selected rows by selector/selection/function/element
+    * `setSelectedIndexes(indexes)` sets the selected rows by an array of indexes
+    * `setSelectedData(filter)` sets the selected rows by a filter function
+        * Filter function arguments are the standard array filter function arguments `value, index, array`
 * Internal
     * `setColumnStyle()` sets the width and visibility of the columns
     * `createElement(tagName, className, attr1, ..., attrN)` creates elements with the appropriate attributes
