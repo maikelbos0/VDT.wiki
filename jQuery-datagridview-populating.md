@@ -16,9 +16,9 @@ Once the grid is in place, you can populate it using the `populate` function ins
         this.populate(new DataGridViewMetaData(
             'firstName', // Current sort column
             false, // Sort descending
+            2, // Total number of items
             25, // Page size
-            0, // Current page
-            2 // Total number of items
+            0 // Current page
         ), [
             { firstName: 'Keanu', lastName: 'Reeves' },
             { firstName: 'Laurence', lastName: 'Fishburne' }
