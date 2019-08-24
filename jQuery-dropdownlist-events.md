@@ -12,6 +12,6 @@ The jQuery-dropdownlist provides a number of events that you can subscribe to wi
 
 ## Events
 
-* `dropdownlist.selectedItemsChanged` fires whenever a user took action to change the selection in the dropdownlist
+* `dropdownlist.selectedItemsChanged` fires whenever a user took action to change the selection in the dropdownlist; it provides an array of selected items in its second parameter
 * `dropdownlist.shown` fires whenever a dropdownlist is opened either programmatically or via user interaction
 * `dropdownlist.hidden` fires whenever a dropdownlist is closed either programmatically or via user interaction
