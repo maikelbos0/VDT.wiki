@@ -11,10 +11,10 @@ The datagridview only provides very basic styling in the provided style sheet `j
 * `.datagridview-sort-toggle` is the element displaying the current sort order if applicable
 * `.datagridview-sort-toggle-ascending` gets added to the sort toggle when sorting ascending
 * `.datagridview-sort-toggle-descending` gets added to the sort toggle when sorting descending
-* `.datagridview-body`
-* `.datagridview-row`
-* `.datagridview-row-selecting`
-* `.datagridview-row-selected`
-* `.datagridview-row > div`
-* `.datagridview-footer`
-* `.datagridview-footer-element`
+* `.datagridview-body` is the container for the grid rows
+* `.datagridview-row` are the data rows inside the body that contain the data
+* `.datagridview-row-selecting` gets added to rows when a user is selecting (with mouse down)
+* `.datagridview-row-selected` gets added to rows that are currently selected
+* `.datagridview-row > div` can be used to access cells in the data rows
+* `.datagridview-footer` is the container for the footer (paging) elements
+* `.datagridview-footer-element` are the containers for each separate footer (paging) plugin
