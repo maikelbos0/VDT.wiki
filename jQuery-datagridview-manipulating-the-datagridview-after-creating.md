@@ -1,1 +1,15 @@
 It's possible to manipulate the datagridview via client-side javascript. The datagridview plugin can be called with a callback parameter function. The function provides access to the DataGridView object via this as a first parameter. It is possible to call the datagridview function multiple times on a selector; this will only create the grid once but provide access to the grid object on the first and on subsequent calls.
+
+```
+<script type="text/javascript">
+    var selectedData;
+    
+    $('#example-table').datagridview(function(grid) {
+        // this refers to the datagridview object
+        selectedData = this.getSelectedData();
+        
+        // parameter grid also refers to the datagridview object
+        grid.setSelectedRows($(false));
+    });
+</script>
+```
