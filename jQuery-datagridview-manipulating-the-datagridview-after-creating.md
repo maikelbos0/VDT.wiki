@@ -41,15 +41,15 @@ Please note that this gives you access to the datagridview internal properties. 
     * `initiatePaging(page, rowsPerPage)`
     * `toggleColumnVisibility(id, visible)`
 * Selection
-getSelectedRows
-getSelectedIndexes
-getSelectedData
-setSelectedRows
-setSelectedIndexes
-setSelectedData
+    * `getSelectedRows()`
+    * `getSelectedIndexes()`
+    * `getSelectedData()`
+    * `setSelectedRows(selector)`
+    * `setSelectedIndexes(indexes)`
+    * `setSelectedData(filter)`
 * Internal
-    * `setColumnStyle`
-    * `createElement`
-displaySortOrder
-displayFooters
-alterSelection
+    * `setColumnStyle()`
+    * `createElement(tagName, className, attr1, ..., attrN)` creates elements with the appropriate attributes
+    * `displaySortOrder()`
+    * `displayFooters()`
+    * `alterSelection(selectedRows, toggle, resetSelection)` alters the selection and triggers `selectionChanged` event if needed
