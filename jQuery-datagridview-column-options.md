@@ -15,7 +15,7 @@ In a data grid view, there is only one required option: the columns to the grid.
                 class: 'text-right',
                 width: 25,
                 visible: true,
-                renderer: function (cell, value, dataObj) {
+                renderer: function (cell, value, dataRow) {
                     cell.text(dataRow[column.data] || "").attr('title', dataRow[column.data] || "");
                 }
             }
