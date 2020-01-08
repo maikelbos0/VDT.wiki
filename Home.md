@@ -1,4 +1,4 @@
-All plugins are available as a Nuget package.
+All plugins are available as Nuget packages.
 
 ## [jQuery-datagridview](jQuery-datagridview)
 
