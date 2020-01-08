@@ -1,5 +1,7 @@
 A jQuery plugin that makes it easy to create a grid view for your tabular data. It allows you to create a table layout on the fly for an array of data-objects while leaving you in full control of where the data comes from.
 
+This plugin is available as a Nuget package.
+
 * [Basic setup](jQuery-datagridview-basic-setup)
 * [Column options](jQuery-datagridview-column-options)
 * [Populating](jQuery-datagridview-populating)
