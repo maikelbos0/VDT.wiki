@@ -47,7 +47,7 @@ A jQuery plugin that makes it easy to create a grid view for your tabular data. 
 
 ## jQuery-rangeslider
 
-A jQuery plugin that makes it easy to transform any html-element into a range slider that is consistent across browsers.
+A jQuery plugin that makes it easy to transform any html-element into a range slider with definable range that is consistent across browsers.
 
 This plugin is available as a Nuget package.
 
