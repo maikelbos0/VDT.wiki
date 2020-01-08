@@ -5,4 +5,6 @@ This plugin is available as a Nuget package.
 * [Basic setup](jQuery-rangeslider-basic-setup)
 * [Input field name](jQuery-rangeslider-input-field-name)
 * [Manipulating the rangeslider after creating](jQuery-rangeslider-manipulating-the-dropdownlist-after-creating)
+* [Events](jQuery-rangeslider-events)
+* [Defaults and options](jQuery-rangeslider-defaults-and-options)
 * [Styling](jQuery-rangeslider-styling)
