@@ -1,4 +1,4 @@
-The jQuery-dropdownlist provides events that you can subscribe to with the jQuery syntax.
+The jQuery-rangeslider provides events that you can subscribe to with the jQuery syntax.
 
 ```
 <script type="text/javascript">
