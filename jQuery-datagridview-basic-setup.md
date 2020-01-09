@@ -1,4 +1,4 @@
-Include the following script files and the style sheets in your page(s). The style sheet `jquery-datagridview.style.css` is optional and provides basic styling; skip this or use it as a template if you want to provide your own stylinh. If you have installed the NuGet package you should find the script files in the Scripts folder and the style sheet in the Content folder.
+Include the following script files and the style sheets in your page(s). The style sheet `jquery-datagridview.style.css` is optional and provides basic styling; skip this or use it as a template if you want to provide your own styling. If you have installed the NuGet package you should find the script files in the Scripts folder and the style sheet in the Content folder.
 
 ```
 <link rel="stylesheet" href="Content/jquery-datagridview.min.css" />
