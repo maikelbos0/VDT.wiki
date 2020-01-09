@@ -2,7 +2,7 @@ The jQuery-dropdownlist provides a number of events that you can subscribe to wi
 
 ```
 <script type="text/javascript">
-    $('#example-dropdown').dropdownlist().on('dropdownlist.selectedItemsChanged', function (event, items, values) {
+    $('#example-dropdown').on('dropdownlist.selectedItemsChanged', function (event, items, values) {
         console.log("New selection: " + values);
     })
 </script>
