@@ -2,7 +2,7 @@ The jQuery-rangeslider provides events that you can subscribe to with the jQuery
 
 ```
 <script type="text/javascript">
-    $('#example-slider').rangeslider().on('rangeslider.valueChanged', function (event, value) {
+    $('#example-slider').on('rangeslider.valueChanged', function (event, value) {
         console.log("New value: " + value);
     })
 </script>
