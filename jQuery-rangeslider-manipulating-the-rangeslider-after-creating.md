@@ -35,7 +35,6 @@ Please note that this gives you access to the rangeslider internal properties. M
 * `setStep(step)` sets the current step; steps are 0-based so step 0 corresponds with the range start value
 * `getValue()` returns the current value
 * `setValue(value)` sets the current value; invalid values are converted to values that are valid steps automatically
-* `getSelectedItems()` returns a jQuery object containing currently selected items
 * Internal functions
     * `createElement(tagName, className, attr1, ..., attrN)` creates elements with the appropriate attributes
     * `getStepWidth()` gets the width in pixels of each step on the current viewport
