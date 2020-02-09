@@ -12,6 +12,10 @@ A jQuery plugin that makes it easy to transform any html-element with children i
 
 An extension to the jQuery-dropdownlist plugin that makes it simple to use as part of your viewmodels.
 
+## [jQuery-numericinput](jQuery-numericinput)
+
+A jQuery plugin that transforms any text input into a numeric input with full localization support.
+
 ## [jQuery-rangeslider](jQuery-rangeslider)
 
 A jQuery plugin that makes it easy to transform any html-element into a range slider with definable range that is consistent across browsers.
