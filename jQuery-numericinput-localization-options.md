@@ -8,7 +8,8 @@ By default, jQuery-numericinput creates an input that uses the US-English locale
 For example, an input with the following attributes with accept and display numbers formatted as `−1'23'456,78`:
 
 ```
-<input type="text" id="example-numericinput" data-decimal-separator="," data-group-separator="'" data-group-sizes="3,2" data-negative-sign="−" />
+<input type="text" id="example-numericinput" data-decimal-separator="," 
+    data-group-separator="'" data-group-sizes="3,2" data-negative-sign="−" />
 
 <script type="text/javascript">
     $('#example-numericinput').numericinput();
