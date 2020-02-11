@@ -28,3 +28,11 @@ When also providing options to the numericinput, the callback function becomes t
 ```
 
 Please note that this gives you access to the numericinput internal properties. Manipulating these properties is unsupported and can create unexpected side effects.
+
+## Functions
+
+* `remove()` removes the numericinput functionality and restores the elements to their original condition
+* `getValue()` gets the current value as a float
+* `setValue(value)` sets the value to the provided parameter; the value should be a float; please note that the new value is NOT checked against minimum and maximum allowed values
+* Internal functions
+    * `error` triggers the temporary error state
