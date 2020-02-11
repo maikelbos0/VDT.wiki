@@ -3,7 +3,8 @@ By default, jQuery-numericinput allows arbitrarily large and small numbers to be
 For example, an input with the following attributes will accept numbers between -10.000 and +10.000:
 
 ```
-<input type="text" id="example-numericinput" data-minimum-value="-10000" data-maximum-value="10000" />
+<input type="text" id="example-numericinput" data-minimum-value="-10000"
+    data-maximum-value="10000" />
 
 <script type="text/javascript">
     $('#example-numericinput').numericinput();
