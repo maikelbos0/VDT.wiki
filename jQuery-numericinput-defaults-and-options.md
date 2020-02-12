@@ -27,3 +27,5 @@ Below are all options that you can provide your own implementation of.
 * `getDecimalSeparator(element)` should return the separator between the integer and decimal part of a number; any string is valid
 * `getDecimalDigits(element)` should return the number of digits in the decimal part of a number; any positive integer, including 0, is valid
 * `getNegativeSymbol(element)` should return the symbol used for negative numbers; any string is valid
+* `getGroupSeparator(element)` should return the separator between groups in the integer part of a number; any string is valid
+* `getGroupSizes(element)` should return the sizes (right to left, where the left-most group size will repeat)of groups in the integer part of a number; an array of positive integers with at least one number is expected
