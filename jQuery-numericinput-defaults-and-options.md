@@ -3,8 +3,7 @@ The jQuery-numericinput is created with ease of use in mind. Almost all options 
 All defaults and options are defined as functions to make them as flexible as possible.
 
 ```
-<div id="example-input">
-</div>
+<input type="text" id="example-input" />
 
 <script type="text/javascript">
     // Override the default to look at a different data-attribute
@@ -20,3 +19,11 @@ All defaults and options are defined as functions to make them as flexible as po
     });
 </script>
 ```
+
+## Options
+
+Below are all options that you can provide your own implementation of.
+
+* `getDecimalSeparator(element)` should return the separator between the integer and decimal part of a number; any string is valid
+* `getDecimalDigits(element)` should return the number of digits in the decimal part of a number; any positive integer, including 0, is valid
+* `getNegativeSymbol(element)` should return the symbol used for negative numbers; any string is valid
