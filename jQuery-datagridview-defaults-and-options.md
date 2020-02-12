@@ -29,22 +29,22 @@ All defaults and options are defined as functions to make them as flexible as po
 
 Below are all options that you can provide your own implementation of.
 
-* `getMetaData` should return the initial meta data to use for the grid; it should return a `DataGridViewMetaData` object
-* `getFooterPlugins` should return the plugin functions to use for building the footer; see [footer plugins](jQuery-datagridview-footer-plugins) for more information
-* `allowColumnResize` should return true for resizable columns in your grid
-* `allowColumnMove` should return true for grids that allow their columns to be switched around
-* `allowSelect` should return true for grids that allow a user to select rows
-* `isMultiselect` should return true for multiple selection; this only works if `allowSelect` returns true for a grid
-* `getContentContainerAttributes` should return an object with html attributes to apply to the content containers of grids
-* `getHeaderAttributes` should return an object with html attributes to apply to the header row of grids
-* `getSortToggleAttributes` should return an object with html attributes to apply to the sort toggle in the sorted column in grids
-* `getHeaderCellAttributes` should return an object with html attributes to apply to the header cells of grids
-* `getHeaderDragAttributes` should return an object with html attributes to apply to the header drag handles in the header cells of grids
-* `getHeaderMoveIndicatorAttributes` should return an object with html attributes to apply to the arrow indicator that shows when moving a header
-* `getHeaderMoveTitleAttributes` should return an object with html attributes to apply to the title element that shows when moving a header
-* `getBodyAttributes` should return an object with html attributes to apply to the container of data rows of grids
-* `getRowAttributes` should return an object with html attributes to apply to the data rows of grids
-* `getCellAttributes` should return an object with html attributes to apply to the data cells of grids
-* `getFooterAttributes` should return an object with html attributes to apply to the footer container of grids
-* `getFooterElementAttributes` should return an object with html attributes to apply to the individual footer elements of grids
-* `getStyleAttributes` should return an object with html attributes to apply to the style elements that grids use for column width and visibility
+* `getMetaData(element)` should return the initial meta data to use for the grid; it should return a `DataGridViewMetaData` object
+* `getFooterPlugins(element)` should return the plugin functions to use for building the footer; see [footer plugins](jQuery-datagridview-footer-plugins) for more information
+* `allowColumnResize(element)` should return true for resizable columns in your grid
+* `allowColumnMove(element)` should return true for grids that allow their columns to be switched around
+* `allowSelect(element)` should return true for grids that allow a user to select rows
+* `isMultiselect(element)` should return true for multiple selection; this only works if `allowSelect` returns true for a grid
+* `getContentContainerAttributes()` should return an object with html attributes to apply to the content containers of grids
+* `getHeaderAttributes()` should return an object with html attributes to apply to the header row of grids
+* `getSortToggleAttributes()` should return an object with html attributes to apply to the sort toggle in the sorted column in grids
+* `getHeaderCellAttributes()` should return an object with html attributes to apply to the header cells of grids
+* `getHeaderDragAttributes()` should return an object with html attributes to apply to the header drag handles in the header cells of grids
+* `getHeaderMoveIndicatorAttributes()` should return an object with html attributes to apply to the arrow indicator that shows when moving a header
+* `getHeaderMoveTitleAttributes()` should return an object with html attributes to apply to the title element that shows when moving a header
+* `getBodyAttributes()` should return an object with html attributes to apply to the container of data rows of grids
+* `getRowAttributes()` should return an object with html attributes to apply to the data rows of grids
+* `getCellAttributes()` should return an object with html attributes to apply to the data cells of grids
+* `getFooterAttributes()` should return an object with html attributes to apply to the footer container of grids
+* `getFooterElementAttributes()` should return an object with html attributes to apply to the individual footer elements of grids
+* `getStyleAttributes()` should return an object with html attributes to apply to the style elements that grids use for column width and visibility
