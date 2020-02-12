@@ -8,4 +8,4 @@ This plugin is available as a Nuget package.
 * [Minimum and maximum value](jQuery-numericinput-minimum-and-maximum-value)
 * [Manipulating the numericinput after creating](jQuery-numericinput-manipulating-the-numericinput-after-creating)
 * [Events](jQuery-numericinput-events)
-* ... [Defaults and options](jQuery-numericinput-defaults-and-options)
+* [Defaults and options](jQuery-numericinput-defaults-and-options)
