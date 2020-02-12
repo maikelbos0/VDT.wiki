@@ -30,6 +30,6 @@ Below are all options that you can provide your own implementation of.
 * `getStepSize(element)` should return the value increase of each step in the range slider; any positive integer value is valid
 * `getValue(element)` should return the starting value of the range slider; any integer value is valid but it will be converted to confirm to a valid step on initializing the slider
 * `getFieldName(element)` should return the field name of the hidden input field that is created for posting the value in a form
-* `getInputAttributes` should return an object with html attributes to apply to the hidden input field
-* `getThumbAttributes` should return an object with html attributes to apply to the thumb element
-* `getTrackAttributes` should return an object with html attributes to apply to the track element
+* `getInputAttributes()` should return an object with html attributes to apply to the hidden input field
+* `getThumbAttributes()` should return an object with html attributes to apply to the thumb element
+* `getTrackAttributes()` should return an object with html attributes to apply to the track element
