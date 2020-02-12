@@ -29,3 +29,8 @@ Below are all options that you can provide your own implementation of.
 * `getNegativeSymbol(element)` should return the symbol used for negative numbers; any string is valid
 * `getGroupSeparator(element)` should return the separator between groups in the integer part of a number; any string is valid
 * `getGroupSizes(element)` should return the sizes (right to left, where the left-most group size will repeat)of groups in the integer part of a number; an array of positive integers with at least one number is expected
+* `getMaximumValue(element)` should return the maximum allowed number; any number is valid
+* `getMinimumValue(element)` should return the minimum allowed number; any number is valid
+* `showError(element)` is the function that is called when an error occurs; no return value is expected
+* `hideError(element)` is the function that is called for clearing the error; no return value is expected
+* `getErrorDisplayDuration(element)` should return the duration in milliseconds between the showError and hideError calls; any positive number is valid
