@@ -35,6 +35,7 @@ Below are all options that you can provide your own implementation of.
 * `allowColumnMove(element)` should return true for grids that allow their columns to be switched around
 * `allowSelect(element)` should return true for grids that allow a user to select rows
 * `isMultiselect(element)` should return true for multiple selection; this only works if `allowSelect` returns true for a grid
+* `hasMultiselectCheckboxes(element)` should return true if multiselect should display checkboxes in the rows; this only works if isMultiselect returns true for a grid
 * `getContentContainerAttributes()` should return an object with html attributes to apply to the content containers of grids
 * `getHeaderAttributes()` should return an object with html attributes to apply to the header row of grids
 * `getSortToggleAttributes()` should return an object with html attributes to apply to the sort toggle in the sorted column in grids
