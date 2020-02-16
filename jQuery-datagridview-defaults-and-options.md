@@ -46,6 +46,8 @@ Below are all options that you can provide your own implementation of.
 * `getBodyAttributes()` should return an object with html attributes to apply to the container of data rows of grids
 * `getRowAttributes()` should return an object with html attributes to apply to the data rows of grids
 * `getCellAttributes()` should return an object with html attributes to apply to the data cells of grids
+* `getTotalRowAttributes()` should return an object with html attributes to apply to the total rows of grids
+* `getTotalCellAttributes()` should return an object with html attributes to apply to the total cells of grids
 * `getFooterAttributes()` should return an object with html attributes to apply to the footer container of grids
 * `getFooterElementAttributes()` should return an object with html attributes to apply to the individual footer elements of grids
 * `getStyleAttributes()` should return an object with html attributes to apply to the style elements that grids use for column width and visibility
