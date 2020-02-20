@@ -36,7 +36,7 @@ Below are all options that you can provide your own implementation of.
 * `isDisabled(element)` should return true if the dropdownlist needs to be disabled on initialization
 * `getItemValue(item)` should return the value of an item
 * `getItemText(item)` should return the text value of an item to be displayed in the closed dropdownlist
-* `getEmptyText()` should return the text that is displayed in a multiselect dropdownlist when no items are selected
+* `getEmptyText(element)` should return the text that is displayed in a multiselect dropdownlist when no items are selected
 * `isMultiselect(element)` should return true for elements which should be multiselect
 * `hasTextSearch(element)` should return true for elements which should have a text search
 * `isTextSearchInsideSelector(element)` should return true for elements which should have the text search inside the selector instead of inside the list
