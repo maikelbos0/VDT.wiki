@@ -41,6 +41,7 @@ Below are all options that you can provide your own implementation of.
 * `hasTextSearch(element)` should return true for elements which should have a text search
 * `isTextSearchInsideSelector(element)` should return true for elements which should have the text search inside the selector instead of inside the list
 * `itemMatchesTextSearch(item, searchText)` should return true for items that should be displayed when filtering on the search text
+* `hasDynamicPositioning(element)` should return true if the dropdownlist should have dynamic positioning upwards or downwards with adjusted height as needed
 * `getContainerAttributes()` should return an object with html attributes to apply to the containers (top-level element) of dropdownlists
 * `getSelectorAttributes()` should return an object with html attributes to apply to the selectors of dropdownlists
 * `getSelectorTextAttributes()` should return an object with html attributes to apply to the text element inside the selectors of dropdownlists
