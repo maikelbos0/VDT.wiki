@@ -24,7 +24,7 @@ Once the grid is in place, you can populate it using the `populate` function ins
             { firstName: 'Keanu', lastName: 'Reeves' },
             { firstName: 'Laurence', lastName: 'Fishburne' }
         ]);
-    );
+    });
 </script>
 ```
 
