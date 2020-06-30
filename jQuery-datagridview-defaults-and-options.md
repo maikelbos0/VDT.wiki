@@ -25,7 +25,7 @@ All defaults and options are defined as functions to make them as flexible as po
 </script>
 ```
 
-##Options
+## Options
 
 Below are all options that you can provide your own implementation of.
 
