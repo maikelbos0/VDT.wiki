@@ -1,4 +1,4 @@
-It is possible to supply your own text for the various text elements that the datagridview uses, by overriding defaults or options in `resources`. All resource texts are the result of functions that take parameters for all useful interpolation arguments. For more information about how to work with these settings, see [defaults and options](jQuery-datagridview-defaults-and-options).
+It is possible to supply your own text for the various text elements that the datagridview uses, by overriding properties in the defaults or options under the `resources` property. All resource texts are the result of functions that take parameters for all useful interpolation arguments. For more information about how to work with these settings, see [defaults and options](jQuery-datagridview-defaults-and-options).
 ```
 <div id="example-table" class="select multiselect">
 </div>
@@ -13,3 +13,8 @@ It is possible to supply your own text for the various text elements that the da
 
 ## Resources
 
+* `getDisplayBasicText(datagridview, page, totalPages)` should return the full text of the basic footer paging display
+* `getDisplayFullText(datagridview, page, totalPages, startRow, endRow, totalRows)` should return thefull text of the extended footer paging display
+* `getPageText(datagridview)` should return the label for the page input footer
+* `getPageSizeText(datagridview)` should return the label for the page size footer
+* `getGoText(datagridview)` should return the submit button text for the page and page size navigation
