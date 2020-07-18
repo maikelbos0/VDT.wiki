@@ -13,5 +13,6 @@ This plugin is available as a Nuget package.
 * [Manipulating the datagridview after creating](jQuery-datagridview-manipulating-the-datagridview-after-creating)
 * [Events](jQuery-datagridview-events)
 * [Defaults and options](jQuery-datagridview-defaults-and-options)
+* [Text and internationalization](jQuery-datagridview-text-and-internationalization)
 * [Footer plugins](jQuery-datagridview-footer-plugins)
 * [Styling](jQuery-datagridview-styling)
