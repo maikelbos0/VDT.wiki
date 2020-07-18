@@ -13,6 +13,8 @@ It is possible to supply your own text for the various text elements that the da
 
 ## Resources
 
+Below are all resource options that you can provide your own implementation of.
+
 * `getDisplayBasicText(datagridview, page, totalPages)` should return the full text of the basic footer paging display
 * `getDisplayFullText(datagridview, page, totalPages, startRow, endRow, totalRows)` should return thefull text of the extended footer paging display
 * `getPageText(datagridview)` should return the label for the page input footer
