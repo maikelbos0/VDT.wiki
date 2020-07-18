@@ -1,5 +1,7 @@
 The jQuery-datagridview is created with ease of use in mind. Almost all options can be configured using data-attributes. However, sometimes there is a need to override the options explicitly or influence the default behaviour. This is possible both by changing the default options, and by explicitly passing the options when first creating the datagridview.
 
+Text resources are also supplied via this mechanism, under the property `resources` under the defaults and options objects. For more information on this, see [text and internationalization](jQuery-datagridview-text-and-internationalization).
+
 All defaults and options are defined as functions to make them as flexible as possible.
 
 ```
