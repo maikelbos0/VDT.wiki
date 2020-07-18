@@ -40,6 +40,9 @@ Please note that this gives you access to the datagridview internal properties. 
     * `getColumns()` returns the currently used column definitions
     * `initiatePaging(page, rowsPerPage)` triggers a paging event with the current meta data and new page/rows per page
     * `toggleColumnVisibility(id, visible)` shows or hides the column referenced by the id; to find the id get the column id from `getColumns`
+    * `getData()` returns the data array that was supplied when populating the grid last, if available
+    * `getTotals()` returns the totals object that was supplied when populating the grid last, if available
+    * `isPopulated()` returns `true` if the grid is populated and `false` if the grid is not populated; please note that an empty data array does count as populated but a `null` data object does not
 * Selection
     * `getSelectedRows()` returns a jQuery object containing currently selected rows
     * `getSelectedIndexes()` returns an array containing the currently selected row indexes
