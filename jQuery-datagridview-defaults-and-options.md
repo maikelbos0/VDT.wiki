@@ -53,19 +53,3 @@ Below are all options that you can provide your own implementation of.
 * `getFooterAttributes()` should return an object with html attributes to apply to the footer container of grids
 * `getFooterElementAttributes()` should return an object with html attributes to apply to the individual footer elements of grids
 * `getStyleAttributes()` should return an object with html attributes to apply to the style elements that grids use for column width and visibility
-
-## Resources
-
-In the defaults or options object, an object named resources can be found. There, the text resources that the datagridview uses are supplied.
-```
-<div id="example-table" class="select multiselect">
-</div>
-
-<script type="text/javascript">
-    // Override the default paging 'Go' text
-    $.fn.datagridview.defaults.resources.getGoText = function(datagridview) {
-        return 'Navigate';
-    }
-</script>
-```
-
