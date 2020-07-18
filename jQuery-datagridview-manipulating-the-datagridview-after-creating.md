@@ -37,12 +37,12 @@ Please note that this gives you access to the datagridview internal properties. 
     * `populate(metaData, data)` populates the grid with the given `DataGridViewMetaData` object and `data` array
     * `remove()` removes the datagridview functionality and restores the element to its original condition
     * `getMetaData()` returns the currently used `DataGridViewMetaData` object to allow you to repopulate the grid
-    * `getColumns()` returns the currently used column definitions
-    * `initiatePaging(page, rowsPerPage)` triggers a paging event with the current meta data and new page/rows per page
-    * `toggleColumnVisibility(id, visible)` shows or hides the column referenced by the id; to find the id get the column id from `getColumns`
     * `getData()` returns the data array that was supplied when populating the grid last, if available
     * `getTotals()` returns the totals object that was supplied when populating the grid last, if available
     * `isPopulated()` returns `true` if the grid is populated and `false` if the grid is not populated; please note that an empty data array does count as populated but a `null` data object does not
+    * `getColumns()` returns the currently used column definitions
+    * `initiatePaging(page, rowsPerPage)` triggers a paging event with the current meta data and new page/rows per page
+    * `toggleColumnVisibility(id, visible)` shows or hides the column referenced by the id; to find the id get the column id from `getColumns`
 * Selection
     * `getSelectedRows()` returns a jQuery object containing currently selected rows
     * `getSelectedIndexes()` returns an array containing the currently selected row indexes
