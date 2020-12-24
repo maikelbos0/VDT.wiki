@@ -6,6 +6,6 @@ This plugin is available as a Nuget package.
 
 * [Basic setup](jQuery-datatreeview-basic-setup)
 * TODO [Manipulating the treeview after creating](jQuery-datatreeview-manipulating-the-dropdownlist-after-creating)
-* TODO [Events](jQuery-datatreeview-events)
+* [Events](jQuery-datatreeview-events)
 * TODO [Defaults and options](jQuery-datatreeview-defaults-and-options)
 * [Styling](jQuery-datatreeview-styling)
