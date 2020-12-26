@@ -31,16 +31,19 @@ Please note that this gives you access to the datatreeview internal properties. 
 
 ## Functions
 
-[TODO]
-
 * General
     * `remove()` removes the dropdownlist functionality and restores the elements to their original condition
     * `enable()` enables the dropdownlist and its form fields if it is currently disabled
     * `disable()` disables the dropdownlist and its form fields if it is currently enabled
 * Selection
-    * `getSelectedItems()` returns a jQuery object containing currently selected items
     * `getSelectedValues()` returns an array of currently selected values
-    * `setSelectedItems(selector)` sets the selected items to only the items matching the provided selection or selector
-    * `selectAllItems()` selects all items
+    * `getSelectedData()` returns an array of currently selected data nodes
+    * `getSelectedNodes()` returns a jQuery object containing currently selected treeview nodes
+    * `setSelectedValues(values)` sets the selected nodes to the items that have one of the values in the `values` array
+    * `setSelectedData(filter)` sets the selected nodes to the items whose data matches the filter function; the function gets called with the node data as a parameter
+    * `setSelectedNodes(selector)` sets the selected nodes to the items matching the provided selection or selector
 * Internal functions
     * `createElement(tagName, className, attr1, ..., attrN)` creates elements with the appropriate attributes
+    * `createList(node, dataArray)` creates a treeview node list as an unordered list
+    * `createNode(list, data)` creates a treeview node as a list item
+    * `triggerSelectionChanged()` triggers the `datatreeview.selectionChanged` event
