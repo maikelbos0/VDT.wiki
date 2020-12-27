@@ -7,7 +7,7 @@ Include the following script files and the style sheets in your page(s). The sty
 <script type="text/javascript" src="Scripts/jquery-datatreeview.min.js"></script>
 ```
 
-The plugin creates an in-place treeview on any element of your choosing by calling the datatreeview function on the jQuery object. It supports creating multiple treeviews at the same time for a jQuery object containing more than one element.
+The plugin creates an in-place treeview on any element of your choosing by calling the datatreeview function on the jQuery object. In the options it expects at least a property `data` which contains an array of node data. It supports creating multiple treeviews at the same time for a jQuery object containing more than one element.
 
 ```
 <div id="example-tree" data-field-name="tree-nodes"></div>
