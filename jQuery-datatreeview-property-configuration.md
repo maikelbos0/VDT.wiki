@@ -8,7 +8,8 @@ The treeview nodes that the datatreeview creates are based on an array of data n
 These defaults can be simply overriden by setting the properties `data-value-property`, `data-selected-property`, `data-text-property` and `data-children-property` on the main treeview element.
 
 ```
-<div id="example-treeview" data-value-property="data" data-selected-property="checked" data-text-property="description" data-children-property="childNodes"></div>
+<div id="example-treeview" data-value-property="data" data-selected-property="checked" data-text-property="description" 
+    data-children-property="childNodes"></div>
 
 <script type="text/javascript">
     $('#example-treeview').datatreeview({
