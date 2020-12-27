@@ -4,3 +4,8 @@ The treeview nodes that the datatreeview creates are based on an array of data n
 * `selected` to determine the selected status of the checkboxes
 * `text` for the label text
 * `children` for possible child nodes
+
+These defaults can be simply overriden by setting the properties `data-value-property`, `data-selected-property`, `data-text-property` and `data-children-property` on the main treeview element.
+
+```
+```
