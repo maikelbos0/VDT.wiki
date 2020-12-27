@@ -1,4 +1,4 @@
-When creating a datatreeview, sometimes you want it to be disabled until some other input occurs. To achieve this, set the data-disabled attribute to 'true'. To enable the datatreeview afterwards, see [manipulating the datatreeview after creating](jQuery-datatreeview-manipulating-the-treeview-after-creating).
+When creating a datatreeview, sometimes you want it to be disabled until some other input occurs. To achieve this, set the data-disabled attribute to 'true'. To enable the datatreeview afterwards, see [manipulating the treeview after creating](jQuery-datatreeview-manipulating-the-treeview-after-creating).
 
 ```
 <div id="example-treeview" data-disabled="true">
