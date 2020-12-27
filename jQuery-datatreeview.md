@@ -5,7 +5,7 @@ A jQuery plugin that makes it easy to create a tree view for your tree-like data
 This plugin is available as a Nuget package.
 
 * [Basic setup](jQuery-datatreeview-basic-setup)
-* TODO [Property configuration](jQuery-datatreeview-property-configuration)
+* [Property configuration](jQuery-datatreeview-property-configuration)
 * [Field name](jQuery-datatreeview-field-name)
 * TODO [Selection](jQuery-datatreeview-selection)
 * [Disabled](jQuery-datatreeview-disabled)
