@@ -7,7 +7,7 @@ All defaults and options are defined as functions to make them as flexible as po
 
 <script type="text/javascript">
     // Override the default to look at a different data-attribute
-    $.fn.numericinput.defaults.getDecimalSeparator = function() {
+    $.fn.numericinput.defaults.getDecimalSeparator = function(element) {
         return $(element).data('decimal-symbol');
     }
     
