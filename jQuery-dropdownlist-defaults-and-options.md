@@ -12,7 +12,7 @@ All defaults and options are defined as functions to make them as flexible as po
 
 <script type="text/javascript">
     // Override the default to look at the class instead of the data-attribute
-    $.fn.dropdownlist.defaults.isMultiselect = function() {
+    $.fn.dropdownlist.defaults.isMultiselect = function(element) {
         return $(element).hasClass('multiselect');
     }
     
