@@ -36,3 +36,11 @@ All defaults and options are defined as functions to make them as flexible as po
 ## Options
 
 Below are all options that you can provide your own implementation of.
+
+* `getValueProperty(element)` should return the name of the property in each data node object that contains the input value
+* `getTextProperty(element)` should return the name of the property in each data node object that contains the label text
+* `getSelectedProperty(element)` should return the name of the property in each data node object that contains the selected status
+* `getChildrenProperty(element)` should return the name of the property in each data node object that contains the child nodes
+* `getFieldName(element)` should return the field name of the input fields that are created for items
+* `hasFreehandSelection(element)` should return true if freehand selection should be used
+* `isDisabled(element)` should return true if the dropdownlist needs to be disabled on initialization
