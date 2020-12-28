@@ -10,11 +10,11 @@ All defaults and options are defined as functions to make them as flexible as po
 
 <script type="text/javascript">
     // Override the default to look at the class instead of the data-attribute
-    $.fn.datagridview.defaults.allowSelect = function() {
+    $.fn.datagridview.defaults.allowSelect = function(element) {
         return $(element).hasClass('select');
     }
 
-    $.fn.datagridview.defaults.isMultiselect = function() {
+    $.fn.datagridview.defaults.isMultiselect = function(element) {
         return $(element).hasClass('multiselect');
     }
     
