@@ -15,7 +15,7 @@ The plugin creates an in-place treeview on any element of your choosing by calli
 <script type="text/javascript">
     $('#example-tree').datatreeview({
         data: [
-            { value: 1, text: 'Foo', selected: true },
+            { value: 1, text: 'Foo' },
             {
                 value: 2,
                 text: 'Bar',
