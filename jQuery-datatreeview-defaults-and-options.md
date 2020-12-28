@@ -44,3 +44,4 @@ Below are all options that you can provide your own implementation of.
 * `getFieldName(element)` should return the field name of the input fields that are created for items
 * `hasFreehandSelection(element)` should return true if freehand selection should be used
 * `isDisabled(element)` should return true if the dropdownlist needs to be disabled on initialization
+* `getToggleOptions(element)` should return an options object that's accepted by the jQuery slideToggle function
