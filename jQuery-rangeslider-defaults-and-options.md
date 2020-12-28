@@ -8,7 +8,7 @@ All defaults and options are defined as functions to make them as flexible as po
 
 <script type="text/javascript">
     // Override the default to look at a different data-attribute
-    $.fn.rangeslider.defaults.getStepSize = function() {
+    $.fn.rangeslider.defaults.getStepSize = function(element) {
         return $(element).data('value-increase');
     }
     
