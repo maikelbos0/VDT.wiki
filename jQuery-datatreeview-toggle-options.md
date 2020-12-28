@@ -1,4 +1,4 @@
-By default the datatreeview toggle icon will expand and collapse instantly. If you wish to use animation instead, you can achieve this with the `data-toggle-duration` property to set the duration and the `data-toggle-easing` property to set the animation style on the treeview element. To provide a full set of options for the toggle function, configure the `getToggleOptions` option. See [Defaults and options](jQuery-datatreeview-defaults-and-options) for more information.
+By default the datatreeview toggle icon will expand and collapse instantly. If you wish to use animation instead, you can achieve this with the `data-toggle-duration` property to set the duration and the `data-toggle-easing` property to set the animation style on the treeview element.
 
 ```
 <div id="example-treeview" data-toggle-duration="1000" data-toggle-easing="linear">
@@ -14,3 +14,5 @@ By default the datatreeview toggle icon will expand and collapse instantly. If y
     });
 </script>
 ```
+
+To provide a full set of options for the toggle function, configure the `getToggleOptions` option. See [Defaults and options](jQuery-datatreeview-defaults-and-options) for more information.
