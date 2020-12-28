@@ -7,7 +7,7 @@ This plugin is available as a Nuget package.
 * [Basic setup](jQuery-datatreeview-basic-setup)
 * [Property configuration](jQuery-datatreeview-property-configuration)
 * [Field name](jQuery-datatreeview-field-name)
-* TODO [Selection](jQuery-datatreeview-selection)
+* [Selection](jQuery-datatreeview-selection)
 * [Disabled](jQuery-datatreeview-disabled)
 * [Manipulating the treeview after creating](jQuery-datatreeview-manipulating-the-treeview-after-creating)
 * [Events](jQuery-datatreeview-events)
