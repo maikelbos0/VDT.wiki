@@ -11,16 +11,16 @@ There are times when you want to enable freehand selection of nodes in the treev
     $('#example-treeview').datatreeview({
         data: [
             {
-                data: '1',
-                description: 'Foo',
-                checked: true,
-                childNodes: [
-                    { data: '4', description: 'Quux', checked: true },
-                    { data: '5', description: 'Quuux' }
+                value: '1',
+                text: 'Foo',
+                selected: true,
+                children: [
+                    { value: '4', text: 'Quux', selected: true },
+                    { value: '5', text: 'Quuux' }
                 ]
             },
-            { data: '2', description: 'Bar', checked: true },
-            { data: '3', description: 'Baz' }
+            { value: '2', text: 'Bar', selected: true },
+            { value: '3', text: 'Baz' }
         ]
     });
 </script>
