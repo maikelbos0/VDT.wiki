@@ -42,6 +42,9 @@ Please note that this gives you access to the datatreeview internal properties. 
     * `setSelectedValues(values)` sets the selected nodes to the items that have one of the values in the `values` array
     * `setSelectedData(filter)` sets the selected nodes to the items whose data matches the filter function; the function gets called with the node data as a parameter
     * `setSelectedNodes(selector)` sets the selected nodes to the items matching the provided selection or selector
+* Node interaction
+    * `collapseNodes(nodes)` collapses the nodes in the `nodes` selector
+    * `expandNodes(nodes)` expands the nodes in the `nodes` selector
 * Internal functions
     * `createElement(tagName, className, attr1, ..., attrN)` creates elements with the appropriate attributes
     * `createList(node, dataArray)` creates a treeview node list as an unordered list
