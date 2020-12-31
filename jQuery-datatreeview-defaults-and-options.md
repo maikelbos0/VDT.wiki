@@ -45,3 +45,4 @@ Below are all options that you can provide your own implementation of.
 * `hasFreehandSelection(element)` should return true if freehand selection should be used
 * `isDisabled(element)` should return true if the dropdownlist needs to be disabled on initialization
 * `getToggleOptions(element)` should return an options object that's accepted by the jQuery slideToggle function
+* `isCollapsed(element)` should return true if the dropdownlist nodes need to be collapsed on initialization
