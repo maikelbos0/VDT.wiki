@@ -9,6 +9,7 @@ This plugin is available as a Nuget package.
 * [Field name](jQuery-datatreeview-field-name)
 * [Selection](jQuery-datatreeview-selection)
 * [Disabled](jQuery-datatreeview-disabled)
+* [Collapsed](jQuery-datatreeview-collapsed)
 * [Toggle options](jQuery-datatreeview-toggle-options)
 * [Manipulating the treeview after creating](jQuery-datatreeview-manipulating-the-treeview-after-creating)
 * [Events](jQuery-datatreeview-events)
