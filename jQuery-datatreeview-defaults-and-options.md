@@ -48,6 +48,7 @@ Below are all options that you can provide your own implementation of.
 * `isCollapsed(element)` should return true if the dropdownlist nodes need to be collapsed on initialization
 * `getListAttributes()` should return an object with html attributes to apply to node lists
 * `getNodeAttributes()` should return an object with html attributes to apply to nodes
+* `getNodeContentAttributes()` should return an object with html attributes to apply to node content elements
 * `getInputAttributes()` should return an object with html attributes to apply to checkbox fields
 * `getLabelAttributes()` should return an object with html attributes to apply to node labels
 * `getTogglerAttributes()` should return an object with html attributes to apply to expand/collapse togglers
